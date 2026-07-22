@@ -1,0 +1,5 @@
+-- Data Seeding Script
+-- Note: Default users (Admin/Librarian) are seeded programmatically
+-- by com.library.database.DatabaseInitializer on system startup.
+-- This ensures secure hashing algorithms (SHA-256 with dynamic salt)
+-- are run correctly at the Java application layer.
