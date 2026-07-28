@@ -85,4 +85,15 @@ public abstract class User {
      * Polymorphic method to display specific menus or dashboards depending on user roles.
      */
     public abstract void displayDashboard();
+
+    @Override
+    public String toString() {
+        return "User{" +
+                "id=" + id +
+                ", username='" + username + '\'' +
+                ", email='" + email + '\'' +
+                ", phone='" + phone + '\'' +
+                ", role='" + role + '\'' +
+                '}';
+    }
 }
