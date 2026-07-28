@@ -712,6 +712,10 @@ public class Main {
         }
     }
 
+    /**
+     * Reads a valid email from the user via CLI.
+     * Validates pattern matches standard email format.
+     */
     private static String readEmail(Scanner scanner, String prompt) {
         while (true) {
             System.out.print(prompt);
@@ -728,6 +732,10 @@ public class Main {
         }
     }
 
+    /**
+     * Reads a valid phone number from the user via CLI.
+     * Validates format allows starting '+' and 10 to 15 digits.
+     */
     private static String readPhone(Scanner scanner, String prompt) {
         while (true) {
             System.out.print(prompt);
@@ -744,6 +752,9 @@ public class Main {
         }
     }
 
+    /**
+     * Reads a valid ISBN (10 or 13 digits) from the user via CLI.
+     */
     private static String readIsbn(Scanner scanner, String prompt) {
         while (true) {
             System.out.print(prompt);
