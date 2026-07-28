@@ -76,4 +76,14 @@ public class InputValidator {
     public static boolean isNonNegative(int val) {
         return val >= 0;
     }
+
+    /**
+     * Validates if the given email belongs to a specific domain.
+     */
+    public static boolean isValidEmailFromDomain(String email, String domain) {
+        if (!isValidEmail(email) || domain == null) {
+            return false;
+        }
+        return email.trim().toLowerCase().endsWith("@" + domain.trim().toLowerCase());
+    }
 }
