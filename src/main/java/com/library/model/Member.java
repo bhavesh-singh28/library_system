@@ -72,4 +72,16 @@ public class Member {
     public void setRegisteredDate(Date registeredDate) {
         this.registeredDate = registeredDate;
     }
+
+    @Override
+    public String toString() {
+        return "Member{" +
+                "id=" + id +
+                ", memberId='" + memberId + '\'' +
+                ", name='" + name + '\'' +
+                ", email='" + email + '\'' +
+                ", phone='" + phone + '\'' +
+                ", registeredDate=" + registeredDate +
+                '}';
+    }
 }
