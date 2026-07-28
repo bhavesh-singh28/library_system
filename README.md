@@ -156,6 +156,16 @@ erDiagram
 
 ---
 
+## Input Validation Rules
+
+The application validates data entries using regex and format bounds to maintain database integrity:
+- **Email Validation**: Standard format check (`user@domain.com`). Optionally supports domain-specific matching.
+- **Phone Number Validation**: Accepts optional leading `+` followed by 10 to 15 digits.
+- **ISBN Validation**: Supports ISBN-10 and ISBN-13 formats (ignores dashes/spaces).
+- **Year Bounds**: Book publication year must lie within the range 1000 to 2100.
+
+---
+
 ## Setup & Running Instructions
 
 ### 1. Database Configuration
